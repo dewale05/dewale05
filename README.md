@@ -11,7 +11,7 @@ Currently studying:
 - Python for Data Analysis
 - Engineering Process Calculations
 
-I enjoy participating in leadership, volunteer, and community-building activities. Through organizations such as NFCS and events like Weekend With The Lord, I have gained valuable experience in teamwork, communication, and project coordination.
+I enjoy participating in leadership, volunteer, and community-building activities. Through organizations such as NFCS and FILGS, I have gained valuable experience in teamwork, communication, and project coordination.
 
 ## 🚀 Skills
 
